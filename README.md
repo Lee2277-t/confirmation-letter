@@ -1,17 +1,17 @@
 # 函证助手 v1.0
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Lee2277-t/confirmation-letter?include_prereleases&label=release)](https://github.com/Lee2277-t/confirmation-letter/releases/latest)
+[![Pages](https://img.shields.io/badge/Pages-%E5%9C%A8%E7%BA%BF%E8%AF%95%E7%94%A8-2ea44f)](https://lee2277-t.github.io/confirmation-letter/)
+
 从往来余额表里挑出要函证的单位，生成**函证控制表**（Excel）和**询证函**（可打印）。
 
-单页 HTML，解压后双击 `index.html` 就能用。不用装、不用联网，**文件只在浏览器里读，不上传任何地方**。
-
-> 仓库：<https://github.com/Lee2277-t/confirmation-letter>
-> 直接下载：<https://github.com/Lee2277-t/confirmation-letter/releases/latest>
+**[在线试用（免安装）](https://lee2277-t.github.io/confirmation-letter/)** · **[下载最新版 ZIP](https://github.com/Lee2277-t/confirmation-letter/releases/latest)** · 单页 HTML，双击 `index.html` 也能用：不用装、不用联网，**文件只在浏览器里读，不上传任何地方**。
 
 ![函证助手界面](docs/preview.png)
 
-**不想下载？** [在线试用](https://lee2277-t.github.io/awesome-lee2277/tools/letter/)（同一份代码，纯前端，文件只在浏览器里读）
+**不想读文档？** 下载 ZIP → 解压 → 双击 `index.html`，就这样。仓库里也有 `index.html`，直接打开同样是完整功能。
 
-**不想读文档？** [下载最新版 ZIP](../../releases/latest) → 解压 → 双击 index.html，就这样。仓库里也有 index.html，直接打开同样是完整功能。
 ---
 
 ## 它解决什么
@@ -181,3 +181,4 @@ MIT
 ---
 
 更多离线小工具（审计、文档、系统）见 [awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277)。
+六个工具一次下齐：[审计工具包 v1.0](https://github.com/Lee2277-t/awesome-lee2277/releases/tag/v1.0-toolbox)。
