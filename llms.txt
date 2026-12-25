@@ -1,0 +1,9 @@
+# confirmation-letter
+
+> Offline browser utility that turns receivable/payable balance tables into audit confirmation control sheets and confirmation letters (high-value full selection + random sample top-up, multi-account counterparty merging). No backend, zero data uploads.
+
+## Usage
+
+- Live demo: https://lee2277-t.github.io/confirmation-letter/
+- Entry: open `index.html` locally (or download `audit-toolbox-v1.2.zip`)
+- Tests: `node --test "test/*.test.mjs"` (if present)
